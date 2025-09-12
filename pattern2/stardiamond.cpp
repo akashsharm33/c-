@@ -6,7 +6,7 @@ int main(){
     cin>>n;
     int nst=1;
     int nsp=n-1;
-    for(int i=1;i<=2*n-1;i++){//should be of of odd length;
+    for(int i=1;i<=2*n-1;i++){//2*n-1 is the number of lines here;
         for(int k=1;k<=nsp;k++){
             cout<<" ";
         }
