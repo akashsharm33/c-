@@ -6,7 +6,7 @@ int main(){
     cin>>n;
     int nst=1;
     int nsp=n-1;
-    for(int i=1;i<=2*n-1;i++){
+    for(int i=1;i<=2*n-1;i++){//should be of of odd length;
         for(int k=1;k<=nsp;k++){
             cout<<" ";
         }
